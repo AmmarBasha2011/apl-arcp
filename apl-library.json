@@ -1,0 +1,20 @@
+{
+  "name": "arcp",
+  "package": "arcp",
+  "version": "1.0.0",
+  "title": "مكتبة arcp — مكتبة arcp للغة APL للغة APL",
+  "description": "مكتبة arcp للغة APL. كلمات عربية للغة APL تلف حزمة arcp.",
+  "entry": "arcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arcp"
+}
