@@ -3,7 +3,7 @@
  "package": "arcp",
  "version": "1.0.0",
  "title": "مكتبة arcp للغة APL",
- "description": "مكتبة arcp للغة APL. كلمات عربية للغة APL تلف حزمة arcp.",
+ "description": "تحليل روابط ARCP وتوليدها بأسماء عربية: استخراج الأجزاء وبناء روابط الواجهة.",
  "entry": "arcp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
